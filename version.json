@@ -1,6 +1,6 @@
 {
-  "version_code": 3,
-  "version_name": "1.0.3",
+  "version_code": 4,
+  "version_name": "1.0.4",
   "apk_url": "https://github.com/Kativin/buzzy-movil/releases/latest/download/Buzzy_El_Multiconcurso.apk",
-  "notas": "Pausa automática al salir del juego (también online) y nuevo ajuste para cambiar el tono de la voz del presentador."
+  "notas": "Nuevo: logros y medallas, chat rápido con emojis en las partidas online. Arreglos: pantallas de distinto tamaño en online, música en la sala online y desplazamiento en la pantalla de logros."
 }
