@@ -1,6 +1,6 @@
 {
-  "version_code": 4,
-  "version_name": "1.0.4",
+  "version_code": 5,
+  "version_name": "1.0.5",
   "apk_url": "https://github.com/Kativin/buzzy-movil/releases/latest/download/Buzzy_El_Multiconcurso.apk",
-  "notas": "Nuevo: logros y medallas, chat rápido con emojis en las partidas online. Arreglos: pantallas de distinto tamaño en online, música en la sala online y desplazamiento en la pantalla de logros."
+  "notas": "Menos consumo de batería mientras juegas y nueva opción «Ahorro de batería» en Ajustes."
 }
