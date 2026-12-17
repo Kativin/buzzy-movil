@@ -1,6 +1,6 @@
 {
-  "version_code": 5,
-  "version_name": "1.0.5",
+  "version_code": 6,
+  "version_name": "1.0.6",
   "apk_url": "https://github.com/Kativin/buzzy-movil/releases/latest/download/Buzzy_El_Multiconcurso.apk",
-  "notas": "Menos consumo de batería mientras juegas y nueva opción «Ahorro de batería» en Ajustes."
+  "notas": "Nuevo: invita a tus amigos a tu sala online con un enlace, y elige el tono y la velocidad de la voz del presentador. Pantalla de selección de personaje renovada."
 }
